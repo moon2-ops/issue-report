@@ -8,6 +8,9 @@ importers:
 
   .:
     dependencies:
+      cfb:
+        specifier: 1.2.2
+        version: 1.2.2
       kordoc:
         specifier: ^4.8.1
         version: 4.8.1(@types/node@26.2.0)

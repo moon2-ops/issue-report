@@ -9,6 +9,7 @@
     "start": "next start"
   },
   "dependencies": {
+    "cfb": "1.2.2",
     "kordoc": "^4.8.1",
     "next": "^15.5.0",
     "react": "^19.1.0",
