@@ -1,6 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  serverExternalPackages: ['kordoc'],
+  serverExternalPackages: ['kordoc', 'cfb'],
 };
 
 export default nextConfig;

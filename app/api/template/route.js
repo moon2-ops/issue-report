@@ -1,5 +1,6 @@
 export const runtime = 'nodejs';
 export const maxDuration = 120;
+import 'cfb';
 
 const SUPPORTED = new Set(['hwp', 'hwpx', 'docx', 'pdf', 'xlsx', 'xls']);
 const MAX_FILE_SIZE = 25 * 1024 * 1024;
